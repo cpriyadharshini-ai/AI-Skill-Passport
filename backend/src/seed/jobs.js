@@ -1,0 +1,22 @@
+// DEMO jobs only (fictional companies) so the recommendation module has data. HR users can add real ones.
+module.exports = [
+  { title: 'Frontend Developer Intern', company: 'Demo Web Studio (demo)', location: 'Chennai', description: 'Build responsive pages with HTML, CSS and JavaScript; learn React.', requiredSkills: ['HTML', 'CSS', 'JavaScript', 'React'] },
+  { title: 'React Developer', company: 'Demo Apps Pvt Ltd (demo)', location: 'Remote', description: 'Create reusable React components and work with Git workflows.', requiredSkills: ['JavaScript', 'React', 'CSS', 'Git'] },
+  { title: 'Node.js Backend Engineer', company: 'Demo Cloud Labs (demo)', location: 'Bengaluru', description: 'Design REST APIs with Express.js and MongoDB or SQL databases.', requiredSkills: ['Node.js', 'Express.js', 'MongoDB', 'SQL'] },
+  { title: 'Full Stack Developer', company: 'Demo Software (demo)', location: 'Chennai', description: 'End-to-end MERN development.', requiredSkills: ['HTML', 'CSS', 'JavaScript', 'React', 'Node.js', 'Express.js', 'MongoDB'] },
+  { title: 'MERN Stack Trainee', company: 'Demo Training Hub (demo)', location: 'Hyderabad', description: 'Trainee role on MongoDB, Express, React and Node.', requiredSkills: ['React', 'Node.js', 'Express.js', 'MongoDB', 'Git'] },
+  { title: 'Junior Machine Learning Engineer', company: 'Demo AI Labs (demo)', location: 'Pune', description: 'Train and evaluate machine learning models in Python.', requiredSkills: ['Python', 'Machine Learning', 'Data Analysis', 'Git'] },
+  { title: 'NLP Engineer', company: 'Demo Language Tech (demo)', location: 'Remote', description: 'Text classification and information extraction with NLP.', requiredSkills: ['Python', 'NLP', 'Machine Learning', 'Deep Learning'] },
+  { title: 'Data Analyst', company: 'Demo Analytics (demo)', location: 'Chennai', description: 'Analyse business data using Python and SQL.', requiredSkills: ['Python', 'Data Analysis', 'SQL'] },
+  { title: 'Business Intelligence Analyst', company: 'Demo Insights (demo)', location: 'Chennai', description: 'Build dashboards and reports for business teams.', requiredSkills: ['SQL', 'Excel', 'Power BI', 'Tableau'] },
+  { title: 'Java Software Engineer', company: 'Demo Enterprise Soft (demo)', location: 'Bengaluru', description: 'Develop Java applications with strong fundamentals.', requiredSkills: ['Java', 'OOP', 'Data Structures', 'SQL', 'Git'] },
+  { title: 'Java Spring Developer', company: 'Demo Fintech (demo)', location: 'Hyderabad', description: 'Build REST services with Spring Boot and Hibernate.', requiredSkills: ['Java', 'Spring Boot', 'Hibernate', 'REST API'] },
+  { title: 'QA Automation Engineer', company: 'Demo Quality Labs (demo)', location: 'Pune', description: 'Automate web and API tests.', requiredSkills: ['Test Automation', 'Selenium', 'Postman', 'JIRA'] },
+  { title: 'Manual QA Tester', company: 'Demo Apps Pvt Ltd (demo)', location: 'Remote', description: 'Write and run test cases, report bugs.', requiredSkills: ['Manual Testing', 'JIRA', 'SQL'] },
+  { title: 'Cloud DevOps Engineer', company: 'Demo Cloud Labs (demo)', location: 'Bengaluru', description: 'Run containerised workloads on the cloud with CI/CD.', requiredSkills: ['AWS', 'Docker', 'Kubernetes', 'Linux', 'CI/CD'] },
+  { title: 'Azure Cloud Associate', company: 'Demo Cloud Services (demo)', location: 'Chennai', description: 'Support Azure deployments.', requiredSkills: ['Azure', 'Linux', 'Docker'] },
+  { title: 'Security Analyst', company: 'Demo SecureNet (demo)', location: 'Mumbai', description: 'Monitor networks and review web application security.', requiredSkills: ['Linux', 'Networking', 'Wireshark', 'OWASP'] },
+  { title: 'Penetration Tester (Junior)', company: 'Demo SecureNet (demo)', location: 'Remote', description: 'Authorised security testing of web applications.', requiredSkills: ['Penetration Testing', 'Networking', 'Linux', 'Python', 'OWASP'] },
+  { title: 'Python Django Developer', company: 'Demo Web Works (demo)', location: 'Chennai', description: 'Build web back ends with Django.', requiredSkills: ['Python', 'Django', 'SQL', 'REST API'] },
+  { title: 'Flask API Developer', company: 'Demo Micro Services (demo)', location: 'Remote', description: 'Create small REST services with Flask.', requiredSkills: ['Python', 'Flask', 'REST API', 'Git'] },
+];

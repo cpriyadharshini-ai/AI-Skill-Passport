@@ -1,0 +1,4 @@
+# Optional but recommended NLP packages. The service still runs without them
+# (it falls back to regex + TF-IDF) and reports what is active at GET /health.
+spacy>=3.7
+sentence-transformers>=2.7

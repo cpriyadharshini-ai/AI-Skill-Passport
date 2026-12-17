@@ -1,0 +1,14 @@
+[
+  {"id": "r1", "text": "Skills: HTML5, CSS3, JavaScript (ES6), React.js, Git. Built a portfolio site with React and Bootstrap. Used Redux for state.",
+   "gold_skills": ["HTML", "CSS", "JavaScript", "React", "Git", "Bootstrap", "Redux"]},
+  {"id": "r2", "text": "Backend intern. Developed REST APIs using Node.js and Express.js with MongoDB (Mongoose). Wrote MySQL queries. Deployed with Docker on AWS.",
+   "gold_skills": ["Node.js", "Express.js", "MongoDB", "SQL", "REST API", "Docker", "AWS"]},
+  {"id": "r3", "text": "Core Java and Spring basics. Also learnt JavaScript for a college web project. Comfortable with Linux and Git.",
+   "gold_skills": ["Java", "JavaScript", "Linux", "Git"]},
+  {"id": "r4", "text": "Python projects: sentiment analysis using NLTK and spaCy, image classifier in TensorFlow and Keras, data cleaning with pandas and NumPy. Trained SVM and random forest models with scikit-learn.",
+   "gold_skills": ["Python", "NLP", "Deep Learning", "Data Analysis", "Machine Learning"]},
+  {"id": "r5", "text": "Full stack project: Next.js frontend with Tailwind CSS, FastAPI backend, PostgreSQL database, GraphQL endpoint. Knowledge of TypeScript.",
+   "gold_skills": ["Next.js", "Tailwind CSS", "FastAPI", "SQL", "GraphQL", "TypeScript"]},
+  {"id": "r6", "text": "Interested in NoSQL concepts and the Node ecosystem. Dashboard built in Power BI and Excel. Knows C++ and C# basics.",
+   "gold_skills": ["Power BI", "Excel", "C++", "C#"]}
+]
