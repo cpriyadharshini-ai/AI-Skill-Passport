@@ -76,16 +76,6 @@ Run tests: `scripts\run-tests.bat`. End-to-end smoke test (everything running): 
 | `TESSERACT_CMD` | `ai-service\.env` | Path to `tesseract.exe` if not on PATH. |
 Restart the service after editing a `.env`.
 
-## Tanglish setup guide (simple explanation)
-1. **Install pannunga**: Node.js, Python (Add to PATH tick pannunga), MongoDB (already iruku). Tesseract optional.
-2. **scripts\setup.bat** run pannunga. Idhu `.env` files create pannum (secret keys automatic), backend + frontend `npm install` pannum, Python virtual environment create panni AI packages install pannum. Spacy/Sentence-Transformers romba periya download - time aagum, wait pannunga. Fail aanalum project run aagum (fallback irukku).
-3. **MongoDB start aagi irukka** nu check pannunga (`net start MongoDB`). Illa na backend "MongoDB is not running" nu sollum.
-4. **scripts\seed.bat** run pannunga. Idhu roles, 215 questions, demo jobs, 3 demo users create pannum. Password screen la oru thadavai dhaan varum - copy panni vechukkonga.
-5. **scripts\start-all.bat** run pannunga. 3 window open aagum. 15 second wait panni browser la `http://localhost:5173` open pannunga.
-6. Student ah login panni: Career & Skills -> Assessments -> GitHub -> Certificates -> Resume -> Skill Passport -> Jobs nu order la poga.
-7. HR ah login panni: Jobs create pannunga, candidates screen panni compare pannunga.
-8. Error vandha `docs\TROUBLESHOOTING.md` paarunga. Gemini / GitHub token optional - theva illa na vittudunga.
-
 ## How the system decides things (summary - details in docs/AI_MODELS.md)
 - **Skill status**: *Verified* = assessment >= 70%; *Developing* 50-69; *Weak* < 50; *Supported* = repo or official-certificate evidence but not assessed; *Unverified* = only claimed.
 - **Job match %** = verified required skills / required skills (rule-based). A second "with evidence" number also counts supported skills.
