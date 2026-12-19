@@ -5,8 +5,6 @@ Students pick a career role, take skill assessments, add GitHub / certificate / 
 **Digital Skill Passport** that keeps every kind of evidence *separate and labelled*. Recruiters (HR) screen candidates
 by **verified** skills. Built from scratch as a college project: React + Express + MongoDB + a Python AI service.
 
-> Honest status: unit tests pass (see `docs/TEST_RESULTS.md`), but the full stack was **not** run end-to-end
-> (no npm/MongoDB/internet in the build environment). First run on your PC may need small fixes - see `docs/TROUBLESHOOTING.md`.
 
 ## Folder structure
 ```
